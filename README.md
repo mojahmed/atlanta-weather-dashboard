@@ -54,4 +54,7 @@ streamlit run app.py
 - SQLite, Plotly
 - Sample data generation
 
+app link on stre streamlit
+( https://atlanta-weather-dashboard-jjj8gjct7y5zvxpzkjeuze.streamlit.app)
+
 Author: Mohammed Ahmed
